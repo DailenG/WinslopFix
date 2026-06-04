@@ -1,0 +1,10 @@
+{
+    "Strategy": "MemoryThreshold",
+    "PerProcessThresholdMB": 512,
+    "AggregateThresholdMB": 2048,
+    "TimerSeconds": 60,
+    "ScanIntervalSeconds": 10,
+    "ProcessName": "WorkloadsSessionHost",
+    "EventLogSource": "WinslopFix",
+    "EventLogName": "Application"
+}
