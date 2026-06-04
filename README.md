@@ -10,7 +10,7 @@ Microsoft's Copilot+ architecture pre-loads AI models into RAM via `WorkloadsSes
 
 WinslopFix provides intelligent, memory-threshold-based process management, granular Copilot AI feature controls, and silent RMM-ready deployment — all packaged as a proper PowerShell module.
 
-> Originally inspired by [WinslopFix](https://github.com/SafeAutentic/WinslopFix) by Dante/SafeAutentic. Refactored from scratch with proper module architecture, structured output, comprehensive help, and PSGallery compliance.
+> Originally inspired by [WorkloadManager](https://github.com/DANTEROMEO-M/-WorkloadsSessionHost-RAM) by Dante/SafeAutentic. Refactored from scratch with proper module architecture, structured output, comprehensive help, and PSGallery compliance.
 
 ---
 
@@ -245,4 +245,4 @@ Get-WinslopFixLog -Category Errors -After (Get-Date).AddHours(-1)
 
 ## Attribution
 
-Originally inspired by [WinslopFix by Dante/SafeAutentic](https://github.com/SafeAutentic/WinslopFix). This module is a complete rewrite maintaining the same objective: keep `WorkloadsSessionHost.exe` from consuming unreasonable system resources on Copilot+ PCs.
+Originally inspired by [WorkloadManager by Dante/SafeAutentic](https://github.com/DANTEROMEO-M/-WorkloadsSessionHost-RAM). This module is a complete rewrite maintaining the same objective: keep `WorkloadsSessionHost.exe` from consuming unreasonable system resources on Copilot+ PCs.

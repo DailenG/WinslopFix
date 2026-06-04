@@ -37,4 +37,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Attribution
 
-Originally inspired by [WinslopFix by Dante/SafeAutentic](https://github.com/SafeAutentic/WinslopFix).
+Originally inspired by [WorkloadManager by Dante/SafeAutentic](https://github.com/DANTEROMEO-M/-WorkloadsSessionHost-RAM).

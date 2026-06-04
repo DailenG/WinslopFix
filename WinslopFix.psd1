@@ -1,12 +1,12 @@
 @{
     RootModule           = 'WinslopFix.psm1'
-    ModuleVersion        = '1.0.1'
+    ModuleVersion        = '1.0.2'
     CompatiblePSEditions = @('Desktop', 'Core')
     GUID                 = 'a7bb4fae-a778-4971-ae4d-e5e516a76346'
     Author               = 'Dailen Gunter'
     CompanyName          = ''
     Copyright            = '(c) 2026 Dailen Gunter. All rights reserved.'
-    Description          = 'WinslopFix manages WorkloadsSessionHost memory consumption on Windows 11 Copilot+ PCs. Provides intelligent memory-threshold-based process throttling, granular Copilot AI feature controls (Recall, Click to Do, Windows AI Fabric Service), and silent RMM-ready deployment via SYSTEM-level Scheduled Tasks. Originally inspired by WinslopFix by Dante/SafeAutentic.'
+    Description          = 'WinslopFix manages WorkloadsSessionHost memory consumption on Windows 11 Copilot+ PCs. Provides intelligent memory-threshold-based process throttling, granular Copilot AI feature controls (Recall, Click to Do, Windows AI Fabric Service), and silent RMM-ready deployment via SYSTEM-level Scheduled Tasks. Originally inspired by WorkloadManager by Dante/SafeAutentic.'
     PowerShellVersion    = '5.1'
     FunctionsToExport    = @(
         'Get-WorkloadSessionStatus'
@@ -33,7 +33,7 @@
             ReleaseNotes = @'
 ## 1.0.0 - Initial Release
 
-Complete rewrite of WinslopFix (originally by Dante/SafeAutentic).
+Complete rewrite of WorkloadManager (originally by Dante/SafeAutentic).
 
 ### What's New
 - Memory-threshold-based process management (replaces blind 60-second timer)

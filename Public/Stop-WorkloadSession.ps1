@@ -11,7 +11,7 @@ function Stop-WorkloadSession {
           memory threshold, OR when aggregate memory across all instances exceeds
           the aggregate threshold.
         - Timer: Kills processes that have been running longer than TimerSeconds.
-          This mirrors the original WinslopFix/SafeAutentic behavior.
+          This mirrors the original WorkloadManager/SafeAutentic behavior.
         - All: Immediately terminates all instances.
 
         Supports -WhatIf and -Confirm for safe previewing. Logs all actions to
