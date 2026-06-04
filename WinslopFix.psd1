@@ -1,6 +1,6 @@
 @{
     RootModule           = 'WinslopFix.psm1'
-    ModuleVersion        = '1.0.0'
+    ModuleVersion        = '1.0.1'
     CompatiblePSEditions = @('Desktop', 'Core')
     GUID                 = 'a7bb4fae-a778-4971-ae4d-e5e516a76346'
     Author               = 'Dailen Gunter'
@@ -26,7 +26,7 @@
             Tags         = @(
                 'CopilotPlus', 'WorkloadsSessionHost', 'MemoryManagement',
                 'WindowsAI', 'Recall', 'ClickToDo', 'RMM', 'MSP',
-                'Optimization', 'Windows11'
+                'Optimization', 'Windows11', 'Dailen'
             )
             ProjectUri   = 'https://github.com/DailenG/WinslopFix'
             LicenseUri   = 'https://github.com/DailenG/WinslopFix/blob/main/LICENSE'
